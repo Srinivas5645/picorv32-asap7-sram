@@ -1,0 +1,31 @@
+Startpoint: _21972_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: ext_valid (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+ 119.18  119.18   clock network delay (propagated)
+   0.00  119.18 ^ _21972_/CLK (DFFHQNx1_ASAP7_75t_R)
+  50.67  169.85 ^ _21972_/QN (DFFHQNx1_ASAP7_75t_R)
+  25.75  195.59 ^ _11715_/Y (AND4x1_ASAP7_75t_R)
+  42.70  238.29 ^ _11716_/Y (AND5x1_ASAP7_75t_R)
+  20.15  258.45 v _11732_/Y (NAND3x1_ASAP7_75t_R)
+  26.15  284.60 v _11927_/Y (AND2x2_ASAP7_75t_R)
+   0.84  285.44 v ext_valid (out)
+         285.44   data arrival time
+
+1000.00 1000.00   clock clk (rise edge)
+   0.00 1000.00   clock network delay (propagated)
+ -20.00  980.00   clock uncertainty
+   0.00  980.00   clock reconvergence pessimism
+-200.00  780.00   output external delay
+         780.00   data required time
+---------------------------------------------------------
+         780.00   data required time
+        -285.44   data arrival time
+---------------------------------------------------------
+         494.56   slack (MET)
+
+

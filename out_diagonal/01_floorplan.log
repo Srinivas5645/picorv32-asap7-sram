@@ -1,0 +1,28 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: kit/tech.lef, created 30 layers, 9 vias
+[INFO ODB-0227] LEF file: kit/cells.lef, created 212 library cells
+[INFO ODB-0227] LEF file: kit/sram.lef, created 1 library cells
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13178, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13211, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13244, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13277, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13310, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13343, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13376, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14772, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14805, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14838, timing group from output port.
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.026, 1.080).
+[INFO IFP-0001] Added 244 rows of 1221 site asap7sc7p5t.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 68.000 68.000 ) um
+[INFO IFP-0101] Core BBox: (  1.026  1.080 ) ( 66.960 66.960 ) um
+[INFO IFP-0102] Core area:                         4343.732 um^2
+[INFO IFP-0103] Total instances area:              2149.976 um^2
+[INFO IFP-0104] Effective utilization:                0.495
+[INFO IFP-0105] Number of instances:                  11833
+[INFO MPL-0035] Macro sram0 placed. Bounding box (1.100um, 24.528um), (9.460um, 66.528um). Orientation MY
+[INFO MPL-0035] Macro sram1 placed. Bounding box (58.500um, 1.536um), (66.860um, 43.536um). Orientation R0
+Design area 2150 um^2 49% utilization.

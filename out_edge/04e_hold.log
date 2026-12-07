@@ -1,0 +1,60 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13156, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13189, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13222, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13255, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13288, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13321, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13354, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14748, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14781, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14814, timing group from output port.
+Startpoint: resetn (input port clocked by clk)
+Endpoint: _23310_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+ 200.00  200.00 v input external delay
+  22.06  222.06 v resetn (in)
+  40.99  263.05 v _21801_/Y (AND2x2_ASAP7_75t_R)
+   0.02  263.07 v _23310_/D (DFFHQNx1_ASAP7_75t_R)
+         263.07   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+ 239.01  239.01   clock network delay (propagated)
+   5.00  244.01   clock uncertainty
+   0.00  244.01   clock reconvergence pessimism
+         244.01 ^ _23310_/CLK (DFFHQNx1_ASAP7_75t_R)
+  24.67  268.68   library hold time
+         268.68   data required time
+---------------------------------------------------------
+         268.68   data required time
+        -263.07   data arrival time
+---------------------------------------------------------
+          -5.60   slack (VIOLATED)
+
+
+[INFO RSZ-0046] Found 4 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -5.605 | -13.268 | _23310_/D
+    final |       0 |       1 |            0 |    +0.0% |  18.867 |   0.000 | _23472_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 1 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement          0.3 u
+average displacement        0.0 u
+max displacement            0.3 u
+original HPWL           53322.6 u
+legalized HPWL          53322.6 u
+delta HPWL                    0 %
+
+Design area 2290 um^2 53% utilization.

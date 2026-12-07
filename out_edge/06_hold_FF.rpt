@@ -1,0 +1,29 @@
+Startpoint: _23474_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: sram1 (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+ 113.76  113.76   clock network delay (propagated)
+   0.00  113.76 ^ _23474_/CLK (DFFHQNx1_ASAP7_75t_R)
+  43.24  157.00 ^ _23474_/QN (DFFHQNx1_ASAP7_75t_R)
+  20.70  177.70 v _11929_/Y (AOI21x1_ASAP7_75t_R)
+   0.56  178.26 v sram1/ce_in (fakeram7_256x32)
+         178.26   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+ 108.98  108.98   clock network delay (propagated)
+   5.00  113.98   clock uncertainty
+   0.00  113.98   clock reconvergence pessimism
+         113.98 ^ sram1/clk (fakeram7_256x32)
+  50.00  163.98   library hold time
+         163.98   data required time
+---------------------------------------------------------
+         163.98   data required time
+        -178.26   data arrival time
+---------------------------------------------------------
+          14.28   slack (MET)
+
+

@@ -1,0 +1,40 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13178, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13211, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13244, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13277, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13310, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13343, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13376, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14772, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14805, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14838, timing group from output port.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file kit/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 105545 rc segments
+[INFO RCX-0439] Coupling Cap extraction soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 55% of 111825 wires extracted
+[INFO RCX-0442] 100% of 111825 wires extracted
+[INFO RCX-0045] Extract 12767 nets, 118312 rsegs, 118312 caps, 165276 ccs
+[INFO RCX-0443] 12767 nets finished
+=== CORNER TT ===
+worst slack max 326.42
+worst slack min 39.63
+tns max 0.00
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.59e-03   4.39e-04   3.66e-07   3.03e-03  18.4%
+Combinational          3.03e-03   3.28e-03   1.25e-06   6.31e-03  38.3%
+Clock                  7.64e-04   7.35e-04   5.61e-08   1.50e-03   9.1%
+Macro                  5.40e-03   0.00e+00   2.58e-04   5.66e-03  34.3%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.18e-02   4.45e-03   2.59e-04   1.65e-02 100.0%
+                          71.5%      27.0%       1.6%

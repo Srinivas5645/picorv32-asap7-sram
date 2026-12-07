@@ -1,0 +1,93 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13156, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13189, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13222, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13255, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13288, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13321, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13354, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14748, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14781, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14814, timing group from output port.
+[INFO GRT-0020] Min routing layer: M2
+[INFO GRT-0021] Max routing layer: M7
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer M1      Track-Pitch = 0.0360  line-2-Via Pitch: 0.0360
+[INFO GRT-0088] Layer M2      Track-Pitch = 0.0390  line-2-Via Pitch: 0.0360
+[INFO GRT-0088] Layer M3      Track-Pitch = 0.0360  line-2-Via Pitch: 0.0360
+[INFO GRT-0088] Layer M4      Track-Pitch = 0.0480  line-2-Via Pitch: 0.0480
+[INFO GRT-0088] Layer M5      Track-Pitch = 0.0480  line-2-Via Pitch: 0.0480
+[INFO GRT-0088] Layer M6      Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0088] Layer M7      Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0003] Macros: 2
+[INFO GRT-0004] Blockages: 4947
+[INFO GRT-0019] Found 205 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 25
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+M1         Vertical            0             0          0.00%
+M2         Horizontal     144521        104310          27.82%
+M3         Vertical       179814        133456          25.78%
+M4         Horizontal     137879        102461          25.69%
+M5         Vertical       144510        106310          26.43%
+M6         Horizontal     109542         74862          31.66%
+M7         Vertical       125434         84606          32.55%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 80574
+[INFO GRT-0198] Via related Steiner nodes: 2612
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 103725
+[INFO GRT-0112] Final usage 3D: 418995
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+M1                   0             0            0.00%             0 /  0 /  0
+M2              104310         40408           38.74%             0 /  0 /  0
+M3              133456         45911           34.40%             0 /  0 /  0
+M4              102461         14902           14.54%             0 /  0 /  0
+M5              106310          6317            5.94%             0 /  0 /  0
+M6               74862           282            0.38%             0 /  0 /  0
+M7               84606             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           606005        107820           17.79%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 81634 um
+[INFO GRT-0014] Routed nets: 12710
+[INFO GRT-0303] Global routing runtime = 00:00:01
+=== BEFORE REPAIR ===
+worst slack max -16.88
+worst slack min -9.42
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 150 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 150 out of 150 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |  -16.877 |     -753.8 |    150 | _23221_/D
+    final |       0 |      90 |       40 |      7 |    41 |    +0.4% |   -2.481 |       -9.7 |    105 | _22839_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 40 buffers.
+[INFO RSZ-0051] Resized 90 instances: 90 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 41 instances.
+[INFO RSZ-0049] Cloned 7 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+Placement Analysis
+---------------------------------
+total displacement         29.7 u
+average displacement        0.0 u
+max displacement            0.7 u
+original HPWL           54718.2 u
+legalized HPWL          54740.9 u
+delta HPWL                    0 %
+
+Design area 2291 um^2 53% utilization.

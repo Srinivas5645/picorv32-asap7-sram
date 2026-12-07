@@ -1,0 +1,61 @@
+
+14. Printing statistics.
+
+=== soc ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    11834        - wires
+    11930        - wire bits
+      172        - public wires
+      268        - public wire bits
+       10        - ports
+      106        - port bits
+    11833 2.14E+03 cells
+      256   22.395   AND2x2_ASAP7_75t_R
+      343   30.006   AND3x1_ASAP7_75t_R
+       72    7.348   AND4x1_ASAP7_75t_R
+       17    1.983   AND5x1_ASAP7_75t_R
+       12    2.799   AO211x2_ASAP7_75t_R
+      961   84.068   AO21x1_ASAP7_75t_R
+       61    8.894   AO221x1_ASAP7_75t_R
+        3    0.525   AO222x2_ASAP7_75t_R
+       16      2.1   AO22x1_ASAP7_75t_R
+       10    2.333   AO31x2_ASAP7_75t_R
+       63    7.348   AO32x1_ASAP7_75t_R
+        3    0.437   AO33x2_ASAP7_75t_R
+       64   11.197   AOI211x1_ASAP7_75t_R
+      200   23.328   AOI21x1_ASAP7_75t_R
+       11    2.245   AOI221x1_ASAP7_75t_R
+        8    1.166   AOI22x1_ASAP7_75t_R
+      633   46.146   BUFx2_ASAP7_75t_R
+        1    0.146   BUFx6f_ASAP7_75t_R
+     1647  480.265   DFFHQNx1_ASAP7_75t_R
+      936   40.941   INVx1_ASAP7_75t_R
+       80   10.498   MAJx2_ASAP7_75t_R
+     2026  177.234   NAND2x1_ASAP7_75t_R
+       16    2.566   NAND3x1_ASAP7_75t_R
+      300   26.244   NOR2x1_ASAP7_75t_R
+        9    1.443   NOR3x1_ASAP7_75t_R
+     1304  152.099   OA211x2_ASAP7_75t_R
+     1263  128.902   OA21x2_ASAP7_75t_R
+        4    0.933   OA221x2_ASAP7_75t_R
+       82   14.347   OA222x2_ASAP7_75t_R
+       55    8.019   OA22x2_ASAP7_75t_R
+       23     5.03   OA31x2_ASAP7_75t_R
+        6    0.875   OA33x2_ASAP7_75t_R
+      139   16.213   OAI21x1_ASAP7_75t_R
+       64    9.331   OAI22x1_ASAP7_75t_R
+      132   11.547   OR2x2_ASAP7_75t_R
+      703   61.498   OR3x1_ASAP7_75t_R
+       52    5.307   OR4x1_ASAP7_75t_R
+       22    2.566   OR5x1_ASAP7_75t_R
+        1    0.044   TIELOx1_ASAP7_75t_R
+      151   24.217   XNOR2x2_ASAP7_75t_R
+       82   13.151   XOR2x2_ASAP7_75t_R
+        2   687.97   fakeram7_256x32
+
+   Chip area for module '\soc': 2135.705680
+     of which used for sequential elements: 480.265200 (22.49%)
+

@@ -1,0 +1,14 @@
+read_liberty -lib -ignore_miss_func kit/sram.lib
+read_verilog src/picorv32.v src/soc.v
+synth -top soc -flatten
+dfflibmap -liberty kit/lib/SEQ_TT.lib -dont_use SDF* -dont_use DFFHQx4*
+opt
+abc -D 1000 -script speed.abc -liberty kit/lib/SIMPLE_TT.lib -liberty kit/lib/INVBUF_TT.lib -liberty kit/lib/AO_TT.lib -liberty kit/lib/OA_TT.lib -dont_use *x1p*_ASAP7* -dont_use *xp*_ASAP7*
+setundef -zero
+hilomap -singleton -hicell TIEHIx1_ASAP7_75t_R H -locell TIELOx1_ASAP7_75t_R L
+splitnets
+opt_clean -purge
+insbuf -buf BUFx2_ASAP7_75t_R A Y
+opt_clean -purge
+tee -o 00_synth.rpt stat -liberty kit/lib/SIMPLE_TT.lib -liberty kit/lib/INVBUF_TT.lib -liberty kit/lib/AO_TT.lib -liberty kit/lib/OA_TT.lib -liberty kit/lib/SEQ_TT.lib -liberty kit/sram.lib
+write_verilog -noattr -noexpr -nohex -nodec soc_7nm.v

@@ -1,0 +1,5 @@
+kit/
+*.odb
+*.spef
+*.guide
+out_*/*.def

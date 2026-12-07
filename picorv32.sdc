@@ -1,0 +1,7 @@
+create_clock -name clk -period 1000 [get_ports clk]
+set_clock_uncertainty -setup 20 [get_clocks clk]
+set_clock_uncertainty -hold  5  [get_clocks clk]
+set_input_delay  200 -clock clk [all_inputs -no_clocks]
+set_output_delay 200 -clock clk [all_outputs]
+set_driving_cell -lib_cell BUFx2_ASAP7_75t_R -pin Y [all_inputs -no_clocks]
+set_load 3.9 [all_outputs]
