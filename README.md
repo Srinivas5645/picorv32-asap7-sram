@@ -107,6 +107,5 @@ bash finish.sh edge
 - CPU design: [PicoRV32](https://github.com/YosysHQ/picorv32) by Claire Xenia Wolf, ISC licence
 - Process kit: ASAP7, from Arizona State University with Arm. SRAM models: FakeRAM 2.0.
 - Tools: Yosys, OpenROAD, Icarus Verilog
-- The controller, scripts and this README were written with an AI assistant (Claude)
 
 **Author:** Srinivas Narasimhan Kaushik
